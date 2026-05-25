@@ -1,16 +1,15 @@
-## Hi there 👋
+- ## Hi there 👋 I'm Farris Qureshi
 
-<!--
-**farrisq123/farrisq123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Student at Macomb Community College  
+💻 Aspiring IT Professional | Passionate About Technology & IT Principles
+📈 Interested in technology, market trends, and continuous learning  
+🏅 Actively pursuing IT certifications to build my professional profile  
 
-Here are some ideas to get you started:
+## What I'm Working On
+- 🔭 I'm currently working on building my **C++ skills through programming assignments (ITCS 2530)**
+- 🌱 I'm currently learning **C++, software development fundamentals, and IT concepts**
+- 💬 Ask me about **technology, the stock market, and current events**
+- ⚡ Fun fact: **I'm always hunting for the best fast food spot in town**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect With Me
+- GitHub: you're already here!
